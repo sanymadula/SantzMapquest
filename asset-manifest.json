@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/SantzMapquest/static/css/main.e444611b.css",
+    "main.js": "/SantzMapquest/static/js/main.c296f8a5.js",
+    "index.html": "/SantzMapquest/index.html",
+    "main.e444611b.css.map": "/SantzMapquest/static/css/main.e444611b.css.map",
+    "main.c296f8a5.js.map": "/SantzMapquest/static/js/main.c296f8a5.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e444611b.css",
+    "static/js/main.c296f8a5.js"
+  ]
+}
