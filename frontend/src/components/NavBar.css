@@ -1,0 +1,68 @@
+.navbar {
+  height: var(--nav-h);
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  display: flex; align-items: center;
+  justify-content: space-between;
+  padding: 0 18px; gap: 12px;
+  box-shadow: 0 2px 8px var(--shadow);
+  z-index: 300; flex-shrink: 0;
+}
+.nav-logo { display: flex; align-items: center; gap: 8px; }
+.nav-logo-icon { font-size: 22px; }
+.nav-logo-text { font-size: 18px; font-weight: 700; color: var(--text); letter-spacing: -0.5px; }
+.nav-logo-text b { color: var(--accent); }
+
+.nav-center { flex: 1; text-align: center; }
+.nav-tag { font-size: 12px; color: var(--muted); font-weight: 700; letter-spacing: 0.5px; }
+
+/* ── Right-side action buttons ── */
+.nav-actions { display: flex; align-items: center; gap: 8px; }
+
+/* View Details button */
+.view-details-btn {
+  position: relative;
+  display: flex; align-items: center; gap: 6px;
+  padding: 7px 14px; border-radius: 20px;
+  border: 1px solid var(--border);
+  background: var(--surface2);
+  color: var(--muted);
+  cursor: pointer;
+  font-family: 'Nunito', sans-serif;
+  font-size: 13px; font-weight: 700;
+  transition: all 0.2s;
+}
+.view-details-btn:hover {
+  border-color: var(--accent);
+  color: var(--text);
+  background: rgba(249,115,22,0.08);
+}
+.view-details-btn.has-data {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: rgba(249,115,22,0.10);
+}
+/* Orange pulse dot when data is available */
+.vd-dot {
+  width: 7px; height: 7px;
+  background: var(--accent);
+  border-radius: 50%;
+  box-shadow: 0 0 6px rgba(249,115,22,0.7);
+  animation: pulse 2s ease infinite;
+}
+
+/* Theme toggle button */
+.theme-toggle {
+  display: flex; align-items: center; gap: 6px;
+  padding: 7px 14px; border-radius: 20px;
+  border: 1px solid var(--border);
+  background: var(--surface2);
+  color: var(--text); cursor: pointer;
+  font-family: 'Nunito', sans-serif;
+  font-size: 13px; font-weight: 700;
+  transition: all 0.2s;
+}
+.theme-toggle:hover {
+  border-color: var(--blue);
+  background: rgba(59,130,246,0.08);
+}
